@@ -13,7 +13,7 @@ script = ExtResource("2_d6uu2")
 awake_texture = ExtResource("1_w2opc")
 sleeping_texture = ExtResource("4_a6jg6")
 blind_texture = ExtResource("5_nx1td")
-speed = 205.0
+speed = 240.0
 waypoints_root = NodePath("")
 
 [node name="Sprite2D" type="Sprite2D" parent="." index="2"]

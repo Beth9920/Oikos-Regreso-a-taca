@@ -11,7 +11,6 @@ func _ready() -> void:
 	sticks_counter = get_node_or_null("UI_Level1/Counters/SticksCounter")
 	_update_counters()
 
-
 func add_wine():
 	wine += 1
 	_update_counters()

@@ -46,7 +46,11 @@ func _on_body_entered(body: Node) -> void:
 
 	#Gets level node
 	var level := get_parent().get_parent()
-
+	
+	print("CONTACT WITH POLYPHEMUS")
+	print("Wine according to level: ", level.wine)
+	print("Wine cost: ", WINE_COST_TO_SLEEP)
+	
 	# If sleeping and player has all sticks, player wins
 	if sleeping:
 		if level.sticks >= BLIND_STICKS_REQUIRED:
@@ -56,9 +60,6 @@ func _on_body_entered(body: Node) -> void:
 
 	# When awake, if player has wine enough, goes to sleep. If player doesn't have enough wine, game over
 	if level.spend_wine(WINE_COST_TO_SLEEP):
-		_go_to_sleep()
-	elif level.wine >= WINE_COST_TO_SLEEP:
-		level.wine -= WINE_COST_TO_SLEEP
 		_go_to_sleep()
 	else:
 		_kill_player(body)
